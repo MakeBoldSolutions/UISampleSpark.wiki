@@ -4,18 +4,16 @@ An Asp.Net MVC Application to demonstrate multiple ways of implementing a simple
 
 For deployments there is an [Azure DevOps project](https://dev.azure.com/markhazleton/SampleMvcCRUD) with Continuous Integration/Continuous Deployment (CI/CD) pipelines to Azure App Services
 
-The Net5 Web application is hosted:
-- IIS on a Amazon Virtual Machine [EmployeeMvcCrud.controlorigins.com](https://employeemvccrud.controlorigins.com/)
-- Microsoft Azure AppService [https://mwhemployeemvccrud.azurewebsites.net/](https://mwhemployeemvccrud.azurewebsites.net/)
+The Net6 Web application is hosted:
+- IIS on an Amazon Web Servies (AWS) Virtual Machine (EC2) [EmployeeMvcCrud.controlorigins.com](https://employeemvccrud.controlorigins.com/)
 
-Older versions of the applications are may hosted on Azure at 
+Older versions of the applications were hosted on Azure (may be active on Free Account)
 - [Azure-MwhSampleCRUD - Framework 4.8](https://mwhsamplecrud.azurewebsites.net/) 
 - [Azure-MwhSampleCore Core 3.1](https://mwhsamplecore.azurewebsites.net/) 
 
 Source code is maintained on GitHub [SampleMvcCRUD](https://github.com/markhazleton/SampleMvcCRUD)
 
 ## Usage
-
 The purpose of this application is to demonstrate various techniques in ASP.Net MVC Framework to do common maintenance activities (also known as Create, Read, Update, Delete or CRUD). 
 This is a project to demonstrate Azure and GitHub integration for a web application
 
@@ -32,7 +30,7 @@ The following topics are covered:
 
 #ASP.Net Frameworks
 1. .NET Standard for Common Projects
-2. .NET 5.0 Web Application
+2. .NET 6.0 Web Application
 
 ## Author
 
@@ -42,11 +40,8 @@ The following topics are covered:
 
 ## Copyright and License
 
-Copyright 2018-2021 [Mark Hazleton](https://linkedin.com/in/markhazleton)
+Copyright 2018-2021 [Mark Hazleton](https://markhazleton.controlorigins.com)
+
 
 Code released under the MIT License.
-
-
-
-
 
